@@ -1,0 +1,1 @@
+Pesanan #[order_number] menunggu pembayaran Anda. Mohon transfer Rp.[order_total] dengan kode perusahaan 70012 dan kode pembayaran [bill_key] via ATM Mandiri atau Internet Banking sebelum [trx_expired_time]

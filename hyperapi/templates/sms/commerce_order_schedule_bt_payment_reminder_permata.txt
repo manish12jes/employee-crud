@@ -1,0 +1,1 @@
+Pesanan #[order_number] menunggu pembayaran Anda. Mohon transfer Rp.[order_total] ke no.rek [permata_va_number] sebelum [trx_expired_time]

@@ -1,0 +1,1 @@
+Terima Kasih, Pesanan #[order_number] sudah kami terima. Silakan transfer Rp.[order_total] dengan kode perusahaan 70012 dan kode pembayaran [bill_key] melalui ATM Mandiri atau internet banking sebelum [trx_expired_time]

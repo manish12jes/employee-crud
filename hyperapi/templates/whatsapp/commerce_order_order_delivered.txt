@@ -1,0 +1,1 @@
+Hi [customer_name], Pesanan Anda #[order_number] - [store_order_number] telah diterima. Terima kasih telah berbelanja di shop.hypermart.co.id

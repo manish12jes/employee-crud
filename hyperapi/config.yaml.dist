@@ -1,0 +1,483 @@
+----
+environment: "staging"
+debug: false
+debug_elastic: false
+host: ":8080"
+jwt_signature: "#ez/7!lNCC+*K>~}a]6&~-6,hyper,/_p(Vo*FWvc{J-_mAVoR&K,r0E_5_==A[{[1[j>`"
+expired_token_hours: "96"
+save_path: "/var/log/hyperapi/"
+under_maintenance: "0"
+database:
+  write: mmdbuser:85gNdr754LCk@tcp(192.168.1.86:3306)/MMdbv3?charset=utf8&parseTime=True&loc=Local
+  read: mmdbuser:85gNdr754LCk@tcp(192.168.1.86:3306)/MMdbv3?charset=utf8&parseTime=True&loc=Local
+  maxidle: 0
+  maxcons: 1000
+clients:
+  hyper_ios_phone: d1856aede635e038af67e9c30884fa7a
+  hyper_droid_phone: 83ca968d172e79eea6d7f711247c7dca
+soc_med:
+  facebook:
+    client_id: '1777462325859131'
+    client_secret: eded3a719aa1eb1b06a72aee6c582f0c
+  google: ''
+glossary_version: 1.2.5
+privacy_policy_version: 1.0.0
+mobile_version:
+  android:
+    version: 2.8.4
+    force_update: '1'
+    need_update: '0'
+    title_id: VERSI 2.8.4 TERSEDIA
+    title_en: v2.8.4 IS NOW AVAILABLE
+    message_id: Ayo update aplikasi hypermart online sekarang untuk menikmati pengalaman belanja online yang lebih baik.
+    message_en: Update hypermart online to enjoy better online shopping experience.
+    social:
+      google: '1'
+      facebook: '1'
+  ios:
+    version: 2.8.2
+    force_update: '1'
+    need_update: '0'
+    title_id: VERSI 2.8.2 TERSEDIA
+    title_en: v2.8.2 IS NOW AVAILABLE
+    message_id: Ayo update aplikasi hypermart online sekarang untuk menikmati pengalaman belanja online yang lebih baik.
+    message_en: Update hypermart online to enjoy better online shopping experience.
+      social:
+        google: '1'
+        facebook: '1'
+        apple: '1'
+modules:
+  smtp:
+    smtp_host: 192.168.209.101
+    smtp_port: '25'
+    from_address: cs@hypermart.co.id
+    from_name: 'Hypermart Online'
+    order_from_address: cs@hypermart.co.id
+    order_from_name: 'Hypermart Online'
+    order_reply_address: help@hypermart.com
+  aws:
+    access_key: AKIAJS3XKHPWADHKSPZA
+    access_secret: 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
+    bucket_name: mm-storage-dev
+  mandrill:
+    api_key: 3-7u44ylZPZYoTPWx__04g
+  amazonses:
+    smtp_host: email-smtp.us-west-2.amazonaws.com
+    smtp_port: '587'
+    smtp_username: AKIAJM7FNNCE2ODSEX5A
+    smtp_password: AhA6QQ+xQhYo+TqTwqHbj/oN6azYxj80RaUe5CyPRKvG
+    from_address: noreply@mataharimall.com
+    from_name: 'hypermart online'
+    order_from_address: orders@mataharimall.com
+    order_from_name: MatahariMall
+    order_reply_address: help.hypermart@mataharimall.com
+  sendgrid:
+    smtp_host: smtp.sendgrid.net
+    smtp_port: '587'
+    smtp_username: matahairmall
+    smtp_password: MatahariMall123*
+    from_address: noreply@mataharimall.com
+    from_name: 'hypermart online'
+    order_from_address: orders@mataharimall.com
+    order_from_name: MatahariMall
+    order_reply_address: help.hypermart@mataharimall.com
+  google:
+    api_key: AIzaSyA9YCrMA_JrWA6lIqn1SbHH3pRSgIPHczM
+  apple:
+    bundle_id: com.hypermart.ios.HypermartMobile
+  jatis:
+    gateway_url: "https://sms-api.jatismobile.com/index.ashx?"
+    gateway_username: ""
+    gateway_password: ""
+    gateway_from: "HiCard"
+    division_of: "IT"
+    batchname: "test"
+    uploaded_by: "hyper"
+    channel: "1"
+    otp:
+      gateway_username: ""
+      gateway_password: ""
+      division_of: "Marketing"
+      channel: "2"
+  whatsapp:
+    chat_api: "https://api.whatsapp.com/send/?phone=6281389000058&text=hi.&app_absent=0"
+    url: ""
+    token: ""
+    country_code: "62"
+    enable_otp: "0"
+solr:
+    host: "https://mmall:Kuningan20@solrstg.mataharimall.net/solr"
+redis:
+    connections:
+      master:
+        host: "localhost:6379"
+        password: ~
+        max_retries: 0
+        idle_timeout: 0
+    usage:
+      master:
+        host: master
+        db: 0
+stores:
+  max_data: 1000
+  range_area : 10
+  range_app_express: 10000
+  range_app_nextday: 10000
+  range_app_regular: 10000
+  show_category_cta: "0"
+  image:
+    express: https://hpm-imgs-prod.s3.amazonaws.com/store_image_express.jpg
+    primo: https://hpm-imgs-prod.s3.amazonaws.com/store_image_primo.jpg
+    nextday: https://hpm-imgs-prod.s3.amazonaws.com/store_image_nextday.jpg
+    regular: https://hpm-imgs-prod.s3.amazonaws.com/store_image_regular.jpg
+    member_promo:
+      express: "https://hpm-imgs-prod.s3.amazonaws.com/express_icon_22032021.png"      
+      primo: "https://hpm-imgs-prod.s3.amazonaws.com/primo_icon_22032021.png"      
+      nextday: "https://hpm-imgs-prod.s3.amazonaws.com/hypermart_online_icon_22032021.png"
+    pickup:
+      express: "https://hpm-imgs-prod.s3.amazonaws.com/store_image_express_pickup_20200324.jpg"      
+      primo: "https://hpm-imgs-prod.s3.amazonaws.com/store_image_primo_pickup_20200324.jpg"      
+      nextday: "https://hpm-imgs-prod.s3.amazonaws.com/store_image_express_pickup_20200324.jpg"
+  store_exceptions:
+    range_area:
+      5954: 6.0
+      18077: 6.0
+  banners: 
+    popup:
+      enable_ios: true
+      enable_android: true
+product:
+    source: elastic
+    fetcher: redis
+    maximum_on_cart: 100
+    maximum_on_cart_sale: 2
+    maximum_related_products: 10
+    maximum_nostock_products: 10
+    maximum_top_sale_products: 10
+    top_sale_day_limits: 125      // Number of days
+    maximum_flash_products: 10
+    maximum_vendor_products: 10
+    maximum_daily_recommendation_products: 10
+    pdp_use_solr: false
+    product_highlight_limit: 10
+elasticserver:
+    server: "http://192.168.209.126:9200"
+    type: "variant"
+    index:
+        products: "search"
+mongodb:
+  master: "mongodbserver"
+default_shopping_lists:
+  1: "Weekly Shopping List"
+  2: "Monthly Shopping List"
+payment:
+   veritrans:
+     api_url: "https://api.sandbox.veritrans.co.id/v2/token"
+     merchant_id: M020694
+     client_id: VT-client-31JoLRyr6fCjq3KL
+     server_id: VT-server-SdJf5rkFo3RtAPDOJCYUgAHl
+     mode: development
+   installment:
+     show_all: false
+   currency_text: "RP"
+   show_all: false
+   doku:
+     api_url: "https://staging.doku.com"
+     mall_id: 6834
+     merchant_chain: NA
+     shared_key: y1HCMZmt0a46
+     public_key: MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAv1jK7V1NR4Yq+bnnOYsBJtrtiP0Ac9ULuzHuBnfhCh1fX1LuoefNHGPPwJ6XlxRMdwDKAd7rvdJ2U1TcCEgzKVHGWf3zyP+qBKDPKvL3cHEeEvI/biN2UbSLGyMID+aimNkQSiAErzU0JoxvUfD8K5tYkVl+sgU5Y7cZhnhIoKxqvP4lzmvua3/dXYPcftEDHg6t59PRL6uGFGT+Rl0mztW0VlnZ4ugscpEb8Fgl4kq2KW1tNzSmzTRlC1xCILIcVI6Zl0CLKEkfDdqP6cAFfvoOnUvEya5s1/rzRU0XDwgv6RLAYRV3+wCFgR4lhxxIqB26XD5gSF473vW0piaCtwIDAQAB
+   nobu:
+     init_url: "https://integration.unikas.co.id/general/Partner/GetQRISSinglePayment"
+     charge_url: "https://notification.unikas.co.id/api/Partner/InquiryPaymentGroup"
+     cancel_url: "https://integration.unikas.co.id/general/Partner/CancelQRIS"
+     login: Username
+     password: Password
+     merchant_id: 936005030000003090
+     store_id: ID2019081900001
+     pos_id: A01
+     secret_key: SecretKey
+     qr_valid_time: 60
+     buffer_time: 30
+     check_status_interval: 5
+     additional_time_correction: 120
+     refund_restriction_issuer: ["93600009", "93600014", "93600536"]
+   midtrans:
+     api_url: ""
+     merchant_id: 
+     client_id: 
+     server_id: 
+     mode: development
+     check_status_interval: "5"
+     countdown_timer: "120"
+     add_customer_info_in_request: 1
+     enable_debug_logs: 1
+     check_status_threshold: 30
+     cache:
+       redis:
+         enabled: true
+         prefix: PAY-STATUS-
+         expiration: 120
+   shopeepay:
+     api_url: "https://api-sandbox.doku.com/shopeepay-emoney/v2/order"
+     request_path: "/shopeepay-emoney/v2/order"
+     notification_path: ""
+     status_api_url: "https://api-sandbox.doku.com/orders/v1/status"
+     status_api_req_path: "/orders/v1/status"
+     client_id: ""
+     secret_key: ""
+     payment_expire_time: 300            # in seconds
+     andriod_callback_url: ""
+     ios_callback_url: ""
+     check_status_interval: "5"
+     countdown_timer: "120"
+     check_status_threshold: 30
+     cache:
+       redis:
+         enabled: true
+         prefix: PAY-STATUS-
+         expiration: 120
+   bca:
+     base_url: "https://devapi.klikbca.com"
+     client_id: "014b1ab9f49a4e30a61ba827a254a322"
+     client_secret: "0Mnn5q/OtSipr43Tql6CE7tkUaafwUsaDPzu+Zd6KqI="
+     hpm_client_id: "4c108d927c01f27a9d3ce3f839be39aa"
+     hpm_client_secret: "YeE0FEJGOdEdLHXWYb7FJt54C4-y_w6uanQ9I1bawRmUhChVko7ypg"
+     partner_service_id: "   00000"
+     company_code: "00000"
+     channel_id: "95231"
+     channel_code: 6011
+     partner_id: "20437"
+     payment_status_uri: "/api/v1.0/transfer-va/status"
+     access_token_uri: "/api/v1.0/access-token/b2b"
+     public_key: "683fb01451ae4607b20ad78c5bcc392e"
+     private_key: "PIb07b27Dvf+hkJDJI50CF/0Y/DELBaclUTYJiBUJjw="
+     payment_expire_time: 300
+     check_status_interval: "5"
+     countdown_timer: "120"
+     buffer_time: "60"
+     bca_public_key_path: ""
+     private_key_path: ""
+     public_key_path: ""
+     check_status_threshold: 30
+     cache:
+       redis:
+         key: BCA-VIRTUAL-ACC
+         enabled: true
+         prefix: PAY-STATUS-
+         expiration: 120
+     
+checkout:
+  review:
+    number_of_delivery_days:
+      express: 0
+      nextday: 1
+      default: 4
+    number_of_pickup_days:
+      express: 1
+    delivery_cost:
+      express:
+        upto:
+          - 7000
+          - 18000
+          - -1
+        default:
+          amount: 25000
+          free_above: -1
+        base_shipping_cart_amount: 800000
+      nextday:
+        upto: []
+        default:
+          amount: 15000
+          free_above: -1
+        base_shipping_cart_amount: 800000
+      default:
+        upto: []
+        default:
+          amount: 15000
+          free_above: -1
+        base_shipping_cart_amount: 800000
+      max_order_amount:
+        express:
+          shipping: 150000
+          pickup: 200000
+        nextday:
+          shipping: 150000
+          pickup: 200000
+        default:
+          shipping: 150000
+          pickup: 200000
+    packaging:
+        charges: 200
+        min_charge: 200
+        max_charge: 1000
+        per_amount: 15000
+        exclude_stores: []
+        specific_stores: []
+    number_of_days_nextday_slots: 3
+    service_fee: 2500
+    default_payment_method: 23
+    delivery_services:
+      default_delivery_service: 1
+      express:
+        slot_exceptions: []
+      pickup:
+        slot_exceptions: []
+      nextday:
+        slot_exceptions: []
+nsq:
+    servers: "nsqd:4150"
+    lookups:
+        - "nsqlookupd:4160"
+directory:
+  static_pages: "./templates/static_pages/"
+  email_notification_templates: "./templates/email/"
+  sms_notification_templates: "./templates/sms/"
+  whatsapp_notification_templates: "./templates/whatsapp/"
+  notification_email_subject_file: "./templates/subject_list.json"
+  data_files: "/data/jsonv3/"
+urls:
+    bridge_pass_encode: "https://www.mataharimall.com/hyperbridge/?type=encode"
+    bridge_pass_valid: "https://www.mataharimall.com/hyperbridge/?type=validate"
+    cdn_url: "https://static-hyper.mataharimall.net/static_pages/"
+scheduler:
+    hour_order_expired: 72
+    minute_sms_pay_reminder: 45
+    otp_expired: 300
+    resend_otp_timer: 120
+    enable_payment_refund_cron: true
+cache:
+  solr:
+    enabled: true
+    compress: true
+    path: "/data/hyper/solr_cache/"
+    max_age: 3600
+parent_category_id: 3852
+membership_promo:
+  category_id: 3852
+  find_us_image: "https://hpm-imgs-prod.s3.amazonaws.com/where_to_find_22032021.png"
+  new_member_offer_screen:
+    upper_color: "#345345"
+    lower_color: "#A45345"
+    image_url: "https://hpm-imgs-prod.s3.amazonaws.com/new_member_promo_offer_25032021.png"
+logger:
+    active: false
+    server: "http://elasticlogserver:9200"
+language:
+    en: "English"
+    id: "Bahasa Indonesia"
+pagination:
+    default_per_page: 25
+suggestion:
+  url: "http://suggestions.mataharimall.net/suggest"
+  channel: "hyp"
+  num_items: 5
+  index: hyper_search_suggest
+  type: search_suggest
+default_email: "customer_hyper@mataharimall.com"
+uat_development:
+  status: true
+  otp_code: "123456"
+sentry:
+  enabled: false
+  dsn: "https://5a41c21e599e49548e64764458a58f8e:bcd07edd1a334a3d8e7c9368d7aa765f@sentry.io/146330"
+ovopos:
+  enabled: true
+  base_url: "https://api.byte-stack.net/pos"
+  mid: HPMAPPSHPMAPPSS
+  tid: "00203000"
+  appid: stagingkey
+  api_key: 46d6e839771a3ab01779dfd2ab7b1ec2a8397cd92d981ae5620d1580dfbb9084
+  store_code: HPMAPPS
+  merc_id: 2
+  reverse_delay: 5
+  reverse_timeout: 15
+  cache:
+    redis:
+      enabled: true
+      prefix: PAY-STATUS-
+      expiration: 120
+ovowallet:
+  enabled: true
+  base_url: "https://app.byte-stack.net"
+  mid: HPMAPPSHPMAPPSS
+  tid: "00203000"
+  appid: stagingkey
+  api_key: 46d6e839771a3ab01779dfd2ab7b1ec2a8397cd92d981ae5620d1580dfbb9084
+  store_code: HPMAPPS
+  merc_id: 2
+  reverse_delay: 5
+  reverse_timeout: 15
+  client_id: oamerchantg
+  client_secret: myclientsecret
+  partner_id: oamerchantg
+  binding_rediret_url: "http://103.106.81.56/deeplink/ovowallet_linking"
+  unbinding_rediret_url: "http://103.106.81.56/deeplink/ovowallet_unlinking"
+  payment_rediret_url: "http://103.106.81.56/deeplink/ovowallet_payment"
+  private_key_path: "/home/localadmin/.ssh/ovo_dian/private.pem"
+  public_key_path: "/home/localadmin/.ssh/ovo_dian/public.pem"
+  cache:
+    redis:
+      enabled: true
+      prefix: PAY-STATUS-
+      expiration: 120
+ovo:
+  base_url: "https://dududev.ovo.id/loyalty-back"
+  api_key: "084b13ecac81e1a8caf1775ad02bd5fa40e7219c8956dba11429a497a0e4cd89"
+  app_id: "hypermart"
+  merchant_id: "2"
+  check_status_interval: "20"
+  enabled: false
+  point:
+    enabled: true
+mmpayment:
+  base_url: "https://payment.mataharimall.net"
+  api_key: "693e9b9c7845298b6fa8b52aaf73096c293d334c11cbaf051485a9d914bf01b1"
+  bearer: "apikey"
+  check_status_interval: "5"
+  countdown_timer: "120"
+  enabled: true
+digital:
+  stores: ["5153","3867"]
+  pulsa:
+    store_id: "5153"
+    redis:
+      key:
+        skus: "digital_pulsa_skus_new"
+        variants: "digital_pulsa_variants_new"
+discount:
+  base_url: "http://localhost:4000"
+  bearer: "bearer"
+  enabled: true
+  auth_required: false
+  username: "aplikasi"
+  password: "4pl1k451_n1h"
+  promotion_qualifier_count: 2
+  cache:
+    redis:
+      expiration: 60
+miscellaneous:
+  cooking_oil_restrictions:
+    enabled: true
+    allowed_limit: 2  #in ltr
+    groups:
+      group_1:
+        weightage: 1.0  #0.5 ltr of oil
+        store_skus: []
+      group_2:
+        weightage: 2.0  #1 ltr of oil
+        store_skus: []
+      group_3:
+        weightage: 4.0  #2 ltr of oil
+        store_skus: []
+      group_4:
+        weightage: 10.0  #5 ltr of oil
+        store_skus: []
+default_images:
+  area: "https://hpm-imgs-dev.s3.amazonaws.com/default_hyprt_logo.png"
+  payment: "https://hpm-imgs-dev.s3.amazonaws.com/default_hyprt_logo.png"
+  voucher: "https://hpm-imgs-dev.s3.amazonaws.com/default_hyprt_logo.png"
+  category: "https://hpm-imgs-dev.s3.amazonaws.com/default_hyprt_logo.png"
+  store: "https://hpm-imgs-dev.s3.amazonaws.com/store_logo/logo_hypermart.png"
+  ovo_transaction: "https://hpm-imgs-prod.s3.amazonaws.com/payment_logo/ovo_logo.png"
+  credit_card: "https://hpm-imgs-dev.s3.amazonaws.com/payment_logo/default_credit_card.png"

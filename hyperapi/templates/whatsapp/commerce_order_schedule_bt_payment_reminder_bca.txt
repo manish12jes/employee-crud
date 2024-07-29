@@ -1,0 +1,1 @@
+Pesanan #[order_number] menunggu pembayaran Anda. Mohon transfer Rp.[order_total] ke rekening virtual account [bca_va_number] melalui ATM BCA/klikbca/mobile banking BCA sebelum [trx_expired_time]

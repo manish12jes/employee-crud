@@ -1,0 +1,1 @@
+Terima Kasih, Pesanan #[order_number] sudah kami terima. Silakan transfer Rp.[order_total] ke rek virtual account [bca_va_number] melalui ATM BCA/klikbca/mobile banking BCA sebelum [trx_expired_time]

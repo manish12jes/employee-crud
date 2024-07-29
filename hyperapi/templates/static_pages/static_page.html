@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="ROBOTS" content="INDEX, FOLLOW">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Hypermart">
+    <title>Hypermart Online</title>
+    <link rel="shortcut icon" href="favicon.ico" type="image/vnd.microsoft.icon">
+    <!-- <link rel="stylesheet" type="text/css" href="[CDN_URL]css/static.css"> -->
+    <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+    <!--[if lt IE 9]>
+        <script src="https://oss.maxcdn.com/html5shiv/3.7.2/html5shiv.min.js"></script>
+        <script src="https://oss.maxcdn.com/respond/1.4.2/respond.min.js"></script>
+        <![endif]-->
+</head>
+
+<body>
+    <section id="main_content" class="container">
+        <div class="content-text">
+            [STATIC_CONTENT]
+        </div>
+    </section>
+    <style>
+        .accordion {
+            color: #000;
+            cursor: pointer;
+            padding: 20px 5px;
+            width: 99%;
+            font-size: 15px;
+            text-align: left;
+            border: 1px solid #4D4D4D;
+            transition: 0.4s;
+            font-weight: bold;
+            border-style: none none solid none;
+            background: none;
+        }
+    
+        .accordion:after {
+            content: "\2304";
+            color: #000;
+            float: right;
+            vertical-align: top;
+            margin-top: -7px;
+            font-size: 19px;
+        }
+        .active:after {
+            content: "\2303";
+        }
+        .panel {
+            padding: 0 5px;
+            color: #4D4D4D;
+            background-color: white;
+            max-height: 0;
+            overflow: hidden;
+            transition: max-height 0.2s ease-out;
+        }
+        ol>li {
+            padding: 10px 5px;
+        }
+
+        ul,
+        ol {
+            padding-left: 15px;
+        }
+    </style>
+</body>
+</html>

@@ -1,0 +1,1 @@
+Terima kasih. Kami telah menerima pembayaran pesanan Anda  [order_number] dengan menggunakan BCA KlikPay. Selanjutnya, Anda akan mendapatkan SMS konfirmasi mengenai status pesanan Anda. CS : 1500216

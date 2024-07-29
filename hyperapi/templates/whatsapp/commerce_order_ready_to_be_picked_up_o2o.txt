@@ -1,0 +1,1 @@
+Pesanan Anda [order_number] telah siap diambil di [pickup_store_name]. Untuk pengambilan selain di E Locker tunjukkan SMS ini + KTP kepada Customer Service kami sebagai bukti pengambilan. CS : 1500216

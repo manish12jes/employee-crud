@@ -1,0 +1,1 @@
+Terima Kasih, Pesanan #[order_number] sudah kami terima. Silakan transfer Rp.[order_total] ke no.rek [permata_va_number] sebelum [trx_expired_time]

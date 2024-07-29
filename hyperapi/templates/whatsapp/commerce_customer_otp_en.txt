@@ -1,0 +1,1 @@
+Dear customer, use this One Time Password [otp_number] to log in to your Hypermart Online account. This OTP will be valid for the next 5 mins.
